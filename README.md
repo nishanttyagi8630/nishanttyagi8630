@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Nishant Tyagi
 
-### 📊 Data Analytics Intern At Veda Technology | CSE Student | Aspiring Data Analyst
+### 📊 Data Analytics Intern At InternNova | CSE Student | Aspiring Data Analyst
 
 Welcome to my GitHub profile! 👋
 
